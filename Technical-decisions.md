@@ -20,6 +20,13 @@
 
 [Babel](https://github.com/babel/babel/tree/main/packages), [React](https://github.com/facebook/react/tree/main/packages), [Jest](https://github.com/facebook/jest/tree/master/packages), [Vue](https://github.com/vuejs/vue/tree/dev/packages), [Angular](https://github.com/angular/angular/tree/master/packages), [Create-React-App](https://github.com/facebook/create-react-app/tree/main/packages), [Material-UI](https://github.com/mui-org/material-ui/tree/next/packages), [Next](https://github.com/vercel/next.js/tree/canary/packages) and much more.
 
+### Learn More
+
+- [Advantages of monorepos](https://danluu.com/monorepo/)
+- [What is monorepo? (and should you use it?)](https://semaphoreci.com/blog/what-is-monorepo)
+- [Guide to Monorepos for Front-end Code](https://www.toptal.com/front-end/guide-to-monorepos)
+- [Monorepos: Please don’t!](https://medium.com/@mattklein123/monorepos-please-dont-e9a279be011b)
+
 ## Lerna & Yarn Workspaces
 
 ## Github Actions
