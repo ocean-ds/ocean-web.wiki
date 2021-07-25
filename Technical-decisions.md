@@ -1,5 +1,9 @@
 ## Monorepo
 
+A monorepo is a version-controlled code repository that holds the source code for multiple applications and libraries, along with the tooling for them. The opposite of the monorepo is multirepo, where each project is held on an entirely separate, version-controlled repository.
+
+This repository `ocean-web` follows a monorepo approach, all officially maintained modules are in the same repo. And here are the pros and cons that we take into consideration:
+
 ### Pros
 
 - **Single source of truth**: all code is located in one repository, remove the need for npm/yarn link or individually update different repos.
