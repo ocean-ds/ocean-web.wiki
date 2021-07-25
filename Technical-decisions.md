@@ -12,6 +12,9 @@
 
 ### Cons
 
+- **No way to restrict access only to some parts of the codebase**. Unfortunately, you can’t share only the part of your monorepo—you will have to give access to the whole codebase, which might lead to some security issues.
+- **Poor Git performance when working on large-scale projects**. This issue starts to appear only on huge applications with more than a million commits and hundreds of devs doing their work simultaneously every day over the same repo.
+- **Higher build time**. Because you will have a lot of source code in one place, it will take way more time for your CI to run everything in order to approve every PR.
 
 ### Examples
 
